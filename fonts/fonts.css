@@ -1,0 +1,5 @@
+/* Bundled so the app works offline (the web version loads these from Google Fonts). */
+@font-face{font-family:'Baloo 2';font-weight:600;font-display:swap;src:url(baloo-2-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Baloo 2';font-weight:800;font-display:swap;src:url(baloo-2-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:600;font-display:swap;src:url(nunito-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:800;font-display:swap;src:url(nunito-latin-800-normal.woff2) format('woff2')}
